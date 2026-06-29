@@ -1,0 +1,8 @@
+{
+  "name": "Quant Energy Analyst Terminal",
+  "description": "Real-time Financial News Aggregator and Quantitative Energy Market Analyst Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

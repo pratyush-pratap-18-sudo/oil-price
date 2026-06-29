@@ -1,0 +1,45 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "Custom operator profile details stored in Firestore under /users/{userId}",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Full name of the terminal operator"
+        },
+        "age": {
+          "type": "integer",
+          "description": "Age of the operator in years"
+        },
+        "dob": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of birth (YYYY-MM-DD)"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Verified telephone or operational link line of the operator"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Optional profile timestamp creation in ISO format"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Optional profile timestamp updation in ISO format"
+        }
+      },
+      "required": ["name", "age", "dob", "phone"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "User profile index by user registration ID"
+    }
+  }
+}
